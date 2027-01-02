@@ -64,7 +64,7 @@ Older changes can be found in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 MIT License
 
 
-Copyright (c) 2026 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
+Copyright (c) 2026-2027 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
 Copyright (c) 2022 AlCalzone <d.griesel@gmx.net>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
