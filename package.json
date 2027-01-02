@@ -36,7 +36,7 @@
     "@iobroker/types": "^8.0.2",
     "@tsconfig/node22": "^22.0.8",
     "@types/node": "^22.20.8",
-    "typescript": "~6.0.3",
+    "typescript": "~7.1.2",
     "@alcalzone/release-script-plugin-manual-review": "^5.2.0"
   },
   "main": "build/main.js",
